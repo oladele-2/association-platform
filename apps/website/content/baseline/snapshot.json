@@ -1228,6 +1228,33 @@
         "mediaIds": [],
         "sortOrder": 5
       }
+    },
+    {
+      "id": "17d65c68-a8d7-4796-b84b-a86ae9448b8c",
+      "kind": "article",
+      "revision": 1,
+      "publishedAt": "2026-12-20T09:00:00.000Z",
+      "content": {
+        "slug": "nma-ogun-congratulates-dr-olalekan-oke-appointment",
+        "title": "NMA Ogun congratulates Dr. Olalekan Oke on his appointment as Executive Secretary",
+        "summary": "The State Officers’ Council, the State Executive Council and the medical community in Ogun State congratulate Dr. Olalekan Oke, Consultant Public Health Physician, on his appointment as Executive Secretary of the Ogun State Primary Health Care Development Board.",
+        "paragraphs": [
+          "The State Officers’ Council (SOC), the State Executive Council (SEC) and the entire medical community in Ogun State, ably led by the Chairman, Dr. Sunday Enimola, heartily congratulate our distinguished colleague, Dr. Olalekan Oke, Consultant Public Health Physician, on his appointment as the Executive Secretary of the Ogun State Primary Health Care Development Board.",
+          "A seasoned public health professional with extensive experience in healthcare service delivery, Dr. Oke previously served as the Director of Disease Control and Immunisation at the Board. His professional journey, academic accomplishments and contributions to public health reflect a longstanding commitment to improving population health and strengthening healthcare systems.",
+          "His wealth of experience, which includes engagement with the World Health Organization on immunisation initiatives, makes this appointment another opportunity to bring his expertise and leadership to bear on the advancement of primary healthcare in Ogun State.",
+          "As he assumes this important responsibility, we wish him wisdom, strength and an impactful tenure characterised by innovation, stronger primary healthcare systems, expanded access to quality services, and improved health outcomes for our people.",
+          "Congratulations, Dr. Oke. The NMA Ogun medical family celebrates you, and we look forward to the lasting impact of this new chapter of service.",
+          "Follow NMA Ogun on Facebook (https://www.facebook.com/nmaogunstate), X (https://www.x.com/nmaogunstate) and Instagram (https://www.instagram.com/nmaogunstate), and follow the association’s channel on WhatsApp (https://whatsapp.com/channel/0029Vb975ZR2ZjCttHSFbB3s) for official updates."
+        ],
+        "author": "Dr. Akintunde Rotimi Richard · Public Relations Officer",
+        "date": "2026-12-20",
+        "venue": "",
+        "office": "",
+        "term": "",
+        "group": "current",
+        "mediaIds": ["231b09c4-5b07-4c55-a8a1-634d1882b4f1"],
+        "sortOrder": 0
+      }
     }
   ],
   "media": [
@@ -1405,6 +1432,13 @@
       "filename": "sacred-heart-interview.webp",
       "alt": "The newsletter interview at Sacred Heart Hospital, Lantoro, Abeokuta · NMA Ogun Newsletter, Third Edition, 2026.",
       "bytes": 60244
+    },
+    {
+      "id": "231b09c4-5b07-4c55-a8a1-634d1882b4f1",
+      "mime": "image/jpeg",
+      "alt": "Photograph of Dr. Olalekan Oke published with the NMA Ogun congratulations announcement.",
+      "filename": "olalekan-oke-appointment.jpg",
+      "bytes": 36696
     }
   ]
 }

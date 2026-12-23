@@ -654,6 +654,31 @@ details[open] .disclosure-icon:after {
 .footer-links a:hover {
   text-decoration: underline;
 }
+.footer-social {
+  border-top: 1px solid #cfd5c8;
+  padding-block: 26px;
+}
+.footer-social > p {
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.footer-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 11px;
+}
+.footer-social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.2s;
+}
+.footer-social-links a:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
 .footer-bottom {
   border-top: 1px solid #cfd5c8;
   display: flex;
@@ -1485,6 +1510,17 @@ dialog figcaption {
   }
   .footer-links {
     font-size: 11px;
+  }
+  .footer-social {
+    padding-block: 22px;
+  }
+  .footer-social > p {
+    font-size: 10px;
+    margin-bottom: 12px;
+  }
+  .footer-social-links {
+    gap: 16px;
+    font-size: 10px;
   }
   .footer-bottom {
     align-items: start;
